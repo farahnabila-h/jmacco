@@ -1,0 +1,28 @@
+@charset "utf-8";
+/* CSS Document */
+body {
+  background-color: #271E1E;
+  font-family: 'Abhaya Libre', serif;
+  font-weight: 800;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0;
+}
+
+.mobile-container {
+  width: 100%;
+  max-width: 390px;
+  height: 300vh;
+  background-color: #5D3B3B;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  color: #FFFFFF;
+}
+
+#products a {
+	color: #FFFFFF;
+	margin-left:50px;
+}

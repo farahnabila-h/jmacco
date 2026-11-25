@@ -1,6 +1,5 @@
 @charset "utf-8";
 /* CSS Document */
-body {background:#271E1E}
 
 * {
   box-sizing: border-box;
@@ -9,7 +8,7 @@ body {background:#271E1E}
 }
 
 body {
-  background-color: #333;
+  background-color: #271E1E;
   font-family: 'Abhaya Libre', serif;
   font-weight: 800;
   display: flex;
