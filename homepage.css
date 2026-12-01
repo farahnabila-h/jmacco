@@ -13,6 +13,7 @@ body {
 .mobile-container {
   width: 100%;
   max-width: 390px;
+  height: 1285px;
   background-color: #FFE8A9;
   position: relative;
   overflow: hidden;

@@ -58,6 +58,19 @@ body {
   left: 55px;
 }
 
+.btn-home:hover {
+ filter: drop-shadow(0px 0px 5px rgba(255, 255, 255, 1));
+ transform: scale(1.075);
+ transition: transform 0.3s ease;
+}
+
+.btn-menu:hover {
+ filter: drop-shadow(0px 0px 5px rgba(255, 255, 255, 1));
+ transform: scale(1.075);
+ transition: transform 0.3s ease;
+}
+
+
 .btn-logo {
   margin: 60px 100px 0px 170px;
   width: 55px;
@@ -105,7 +118,7 @@ body {
 
 #item-desc h2.price {
   font-size: 18px;
-  margin-top: 2px;
+  margin-top: -20px;
 }
 
 #item-desc img {
@@ -126,6 +139,12 @@ body {
   padding: 0 24px;
   box-sizing: border-box;
   margin-bottom: 45px;
+}
+
+#order:hover{
+	filter:brightness(100%) drop-shadow(0px 0px 15px rgba(255, 255, 200, 1.0));
+	transform: scale(0.95);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
 #order a {
@@ -194,6 +213,12 @@ body {
   margin-bottom: 10px;
 }
 
+#others img:hover {
+	filter:brightness(100%) drop-shadow(0px 0px 15px rgba(240, 224, 145, 0.9));
+	transform: scale(0.9);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
 .other-item h3 {
   font-size: 16px;
   margin: 0;
@@ -219,6 +244,14 @@ body {
 }
 
 .footer-contact p {
+  margin: 0;
+  font-size: 10px;
+  font-weight: 50;
+  line-height: 0.9;
+  color: #FFEFC2
+}
+
+.footer-contact a {
   margin: 0;
   font-size: 10px;
   font-weight: 50;

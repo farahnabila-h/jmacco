@@ -58,6 +58,18 @@ body {
   left: 55px;
 }
 
+.btn-home:hover {
+ filter: drop-shadow(0px 0px 5px rgba(255, 255, 255, 1));
+ transform: scale(1.075);
+ transition: transform 0.3s ease;
+}
+
+.btn-menu:hover {
+ filter: drop-shadow(0px 0px 5px rgba(255, 255, 255, 1));
+ transform: scale(1.075);
+ transition: transform 0.3s ease;
+}
+
 .btn-logo {
   margin: 60px 100px 0px 170px;
   width: 55px;
@@ -116,10 +128,11 @@ body {
 }
 
 #item-desc p {
+  font-family: Abhaya Libre ExtraBold;
   font-size: 14px;
   line-height: 1.35;
   margin: 10px 0 18px 0;
-  font-weight: 600;
+  font-weight: 500;
 }
 
 #order {
@@ -139,6 +152,12 @@ body {
   border-radius: 10px;
   font-size: 14px;
   font-weight: 800;
+}
+
+#order:hover{
+	filter:brightness(100%) drop-shadow(0px 0px 15px rgba(255, 255, 200, 1.0));
+	transform: scale(0.95);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
 #info {
@@ -204,6 +223,12 @@ body {
   font-size: 16px;
   margin: 0;
   line-height: 1.2;
+}
+
+#others img:hover {
+	filter:brightness(100%) drop-shadow(0px 0px 15px rgba(240, 224, 145, 0.9));
+	transform: scale(0.9);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
 #footer {
