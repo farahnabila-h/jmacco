@@ -95,7 +95,13 @@ body {
 }
 
 #box h3{
-	color:#FFEFC2;
+	background-color:#362A28;
+	border-radius:10px; 
+	width: 150px;
+	height: 30px;
+	z-index: 100;
+	text-align: center;
+	align-content: center;
 }
 
 #email h3 {
@@ -124,8 +130,8 @@ body {
 	margin-top: -10px;
 }
 
-#socials img {
-	 z-index: 100;
+#socials img{
+	z-index: 100;
 }
 
 #footer {
@@ -136,7 +142,7 @@ body {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  margin-top: auto;
+  margin-top: 50px;
   z-index: 150;
 }
 
