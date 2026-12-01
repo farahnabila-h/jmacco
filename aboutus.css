@@ -1,0 +1,139 @@
+@charset "utf-8";
+/* CSS Document */
+body {
+  background-color: #271E1E;
+  font-family: 'Abhaya Libre', serif;
+  font-weight: 800;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0;
+}
+
+.mobile-container {
+  width: 100%;
+  max-width: 390px;
+  background-color: #5E4A48;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  color: #FFFFFF;
+}
+
+.pattern {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.pattern img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+#navigation {
+  z-index: 3;
+  position: relative;
+}
+
+#navigation img {
+  width: 100%;
+  display: block;
+  z-index: 3;
+}
+
+#buttons {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 4;
+}
+
+#buttons img,
+#buttons .btn-bm {
+  z-index: 4;
+  position: absolute;
+}
+
+.btn-home {
+  top: 72px;
+  left: 18px;
+}
+
+.btn-menu {
+  top: 73px;
+  left: 55px;
+}
+
+.btn-logo {
+  margin: 60px 100px 0px 170px;
+  width: 55px;
+}
+
+#title h2{
+	font-family:'Abhaya Libre', serif;
+	color: #FFEFC2;
+	font-size: 32px;
+	margin-top: -10px;
+	margin-bottom: 10px
+}
+
+#desc p {
+	font-family:'Abhaya Libre', serif;
+	color: #FFEFC2;
+	text-align: center;
+	font-weight: 500;
+	font-size: 15px;
+	margin:10px 30px 0px;
+	padding-bottom: 12px
+}
+
+#footer {
+  width: 100%;
+  background-color: #362A28;
+  padding: 20px 18px;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 40px;
+  z-index: 50;
+}
+
+.footer-contact h3,
+.footer-social h3 {
+  color: #FFEFC2;
+  font-size: 13px;
+  margin: 0 0 4px 0;
+}
+
+.footer-contact p {
+  margin: 0;
+  font-size: 10px;
+  font-weight: 50;
+  line-height: 1.3;
+  color: #FFEFC2
+}
+
+.footer-line {
+  width: 1px;
+  height: 50px;
+  background-color: #FFFFFF;
+}
+
+.social-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-right: 50px;
+}

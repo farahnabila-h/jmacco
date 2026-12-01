@@ -8,13 +8,102 @@
 
 <body>
 <div class="mobile-container">
-	<div id="products">
-	<h2>PRODUCTS</h2>
-	<a href="kekbatik.html">KEK BATIK</a>
-	<a href="maccheese.html">MAC AND CHEESE</a>
-	<a href="drink.html">CHOCOLATE DRINK</a>
-	</div>
+  <input type="checkbox" id="menu-toggle" class="menu-toggle">
 
+  <div id="navigation">
+    <img src="jmaccokekbatik/navbar.png" width="390px">
+  </div>
+    
+  <div id="buttons">
+    <label for="menu-toggle" class="btn-menu">&#9776;</label>
+    <img src="jmaccokekbatik/logo2.png" width="50px" class="btn-logo">
+  </div>
+
+  <nav id="dropdown-menu">
+    <a href="homepage.html">PRODUCTS &amp; SERVICES</a>
+    <a href="aboutus.html">ABOUT US</a>
+    <a href="contact.html">CONTACT US</a>
+  </nav>
+
+  <label for="menu-toggle" class="blur-overlay"></label>
+
+  <div class="main-content">
+
+    <div id="title">
+      <h2>OUR PRODUCTS</h2>
+
+      <div class="product-card">
+        <img src="jmaccoproduct/mac.png" class="card-bg">
+        <a href="maccheese.html" class="see-more-btn">
+          <img src="jmaccoproduct/button.png">
+        </a>
+      </div>
+
+      <div class="product-card">
+        <img src="jmaccoproduct/batik.png" class="card-bg">
+        <a href="kekbatik.html" class="see-more-btn">
+          <img src="jmaccoproduct/button.png">
+        </a>
+      </div>
+
+      <div class="product-card">
+        <img src="jmaccoproduct/drink.png" class="card-bg">
+        <a href="drink.html" class="see-more-btn">
+          <img src="jmaccoproduct/button.png">
+        </a>
+      </div>
+    </div>
+
+    <div id="method">
+      <h2>ORDERING METHOD</h2>
+      <div class="method-row">
+        <img src="jmaccoproduct/preorder.png" class="method-icon">
+        <div class="method-text">
+          <h3>PRE-ORDER</h3>
+          <p>Customers can contact the number provided or fill in the Google Forms we share to place orders, once ready, customers can pick them up or we can deliver them right to their doors.</p>
+        </div>
+      </div>
+    </div>
+    
+    <div id="collection">
+      <h2>COLLECTION METHOD:</h2>
+      <div class="collection-grid">
+        <div class="collection-col">
+          <img src="jmaccoproduct/pickup.png" class="col-icon">
+          <h3>SELF-<br>COLLECTION</h3>
+          <p>Customers can pick up their orders at the designated locations. Just place your orders and we can agree on a time for your pickup!</p>
+        </div>
+
+        <div class="collection-col">
+          <img src="jmaccoproduct/deli.png" class="col-icon">
+          <h3>DOOR TO DOOR<br>DELIVERY</h3>
+          <p>Don’t have the time to pick the items up yourself? Don’t worry, we can deliver your orders straight to your doors! We do however, require an additional fee for delivery</p>
+          <a href="#delivery-info" class="learn-more-btn">LEARN MORE</a>
+        </div>
+      </div>
+    </div>
+    
+    <div id="footer">
+      <img src="jmaccohome/jmaccologo.png" width="75px">
+      <div class="footer-contact">
+        <h3>Contact Us</h3>
+        <p>Email:</p>
+        <p>jmacco203@gmail.com</p>
+      </div>
+      
+      <div class="footer-line"></div>
+      
+      <div class="footer-social">
+        <h3>Our Socials</h3>
+        <div class="social-row">
+          <a href="https://www.instagram.com/by.jmacco?hvrq=d2VzbGl3Nm1wd3ll"><img src="jmaccokekbatik/insta.png" width="22px"></a>
+          <a href="https://www.tiktok.com/@by.jmacco?_r=1&_t=ZS-9BhjKROUshZ"><img src="jmaccokekbatik/tiktok.png" width="16px"></a>
+          <a href="https://wa.link/9hu7xa"><img src="jmaccokekbatik/whatsapp.png" width="22px"></a>
+        </div>
+      </div>
+    </div>
+
+  </div>
 </div>
 </body>
 </html>

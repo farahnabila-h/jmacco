@@ -65,23 +65,14 @@ body {
 
 #bg {
   z-index: 1;
-  margin-top: -130px;
+  margin-top: -150px;
   position: relative;
-}
-
-#bg::after {
-  content: "";
-  position: absolute;
-  bottom: 0;
-  left: 0;
-  width: 100%;
-  height: 140px;
-  background: linear-gradient(to bottom, transparent, #5D3B3B);
 }
 
 #bg img {
   display: block;
   filter: brightness(0.85);
+  margin-top: -20px
 }
 
 #item-desc {
@@ -101,6 +92,7 @@ body {
   font-size: 30px;
   margin: 0;
   line-height: 1.1;
+  margin-top: 50px
 }
 
 #item-desc h2.price {

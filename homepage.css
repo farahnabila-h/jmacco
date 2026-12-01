@@ -13,16 +13,287 @@ body {
 .mobile-container {
   width: 100%;
   max-width: 390px;
-  height: 300vh;
-  background-color: #5D3B3B;
+  background-color: #FFE8A9;
+  position: relative;
+  overflow: hidden;
   display: flex;
   flex-direction: column;
   align-items: center;
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
-  color: #FFFFFF;
+  color: #362A28;
 }
 
-#products a {
-	color: #FFFFFF;
-	margin-left:50px;
+.menu-toggle {
+  display: none;
+}
+
+#navigation {
+  z-index: 5;
+  position: relative;
+  width: 100%;
+}
+
+#navigation img {
+  width: 100%;
+  display: block;
+}
+
+#buttons {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 6;
+}
+
+.btn-menu {
+  position: absolute;
+  top: 66px;
+  left: 22px;
+  color: #FFFFFF;
+  font-size: 26px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.btn-logo {
+  position: absolute;
+  top: 56px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 55px;
+}
+
+#dropdown-menu {
+  display: none;
+  flex-direction: column;
+  gap: 16px;
+  width: 100%;
+  background-color: #362A28;
+  padding: 18px 24px 26px;
+  box-sizing: border-box;
+  position: relative;
+  z-index: 5;
+}
+
+#dropdown-menu a {
+  color: #FFFFFF;
+  text-decoration: none;
+  font-size: 16px;
+  letter-spacing: 0.5px;
+}
+
+.blur-overlay {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background-color: rgba(39, 30, 30, 0.25);
+  z-index: 3;
+}
+
+.main-content {
+  width: 100%;
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.menu-toggle:checked ~ #dropdown-menu {
+  display: flex;
+}
+
+.menu-toggle:checked ~ .blur-overlay {
+  display: block;
+}
+
+.menu-toggle:checked ~ .main-content {
+  filter: blur(5px);
+}
+
+#title {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0 20px;
+  box-sizing: border-box;
+}
+
+#title h2 {
+  font-family: 'Abhaya Libre', serif;
+  color: #362A28;
+  font-size: 26px;
+  text-align: center;
+  margin: 0 0 16px 0;
+}
+
+.product-card {
+  position: relative;
+  width: 340px;
+  margin-bottom: 16px;
+}
+
+.product-card .card-bg {
+  width: 100%;
+  display: block;
+}
+
+.see-more-btn {
+  position: absolute;
+  bottom: 14px;
+  left: 120px;
+  top: 45px;
+  width: 120px;
+  display: block;
+}
+
+.see-more-btn img {
+  width: 100%;
+  display: block;
+}
+
+#method {
+  width: 100%;
+  padding: 20px 22px;
+  box-sizing: border-box;
+}
+
+#method h2 {
+  font-family: 'Abhaya Libre', serif;
+  color: #362A28;
+  font-size: 20px;
+  text-align: center;
+  margin: 0 0 18px 0;
+}
+
+.method-row {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.method-icon {
+  width: 95px;
+  flex-shrink: 0;
+}
+
+.method-text h3 {
+  font-family: 'Abhaya Libre', serif;
+  color: #362A28;
+  font-size: 16px;
+  margin: 0 0 6px 0;
+}
+
+.method-text p {
+  font-family: 'Abhaya Libre', serif;
+  color: #362A28;
+  font-size: 11px;
+  font-weight: 500;
+  line-height: 1.35;
+  margin: 0;
+}
+
+#collection {
+  width: 100%;
+  padding: 16px 18px 32px;
+  box-sizing: border-box;
+}
+
+#collection h2 {
+  font-family: 'Abhaya Libre', serif;
+  color: #362A28;
+  font-size: 20px;
+  text-align: center;
+  margin: 0 0 20px 0;
+}
+
+.collection-grid {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.collection-col {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.col-icon {
+  height: 48px;
+  width: auto;
+  margin-bottom: 10px;
+}
+
+.collection-col h3 {
+  font-family: 'Abhaya Libre', serif;
+  color: #362A28;
+  font-size: 13px;
+  text-align: center;
+  line-height: 1.25;
+  margin: 0 0 8px 0;
+}
+
+.collection-col p {
+  font-family: 'Abhaya Libre', serif;
+  color: #362A28;
+  font-size: 10.5px;
+  font-weight: 500;
+  line-height: 1.35;
+  text-align: left;
+  margin: 0 0 14px 0;
+}
+
+.learn-more-btn {
+  display: inline-block;
+  background-color: #362A28;
+  color: #FFFFFF;
+  text-decoration: none;
+  font-size: 10px;
+  letter-spacing: 0.5px;
+  padding: 7px 22px;
+  border-radius: 8px;
+  margin-top: 2px;
+}
+
+#footer {
+  width: 100%;
+  background-color: #362A28;
+  padding: 20px 22px;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: auto;
+}
+
+.footer-contact h3,
+.footer-social h3 {
+  color: #FFEFC2;
+  font-size: 13px;
+  margin: 0 0 4px 0;
+}
+
+.footer-contact p {
+  margin: 0;
+  font-size: 10px;
+  font-weight: 400;
+  line-height: 1.35;
+  color: #FFEFC2;
+}
+
+.footer-line {
+  width: 1px;
+  height: 55px;
+  background-color: #FFFFFF;
+}
+
+.social-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 4px;
 }
