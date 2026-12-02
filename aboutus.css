@@ -75,6 +75,18 @@ body {
   left: 55px;
 }
 
+.btn-home:hover {
+ filter: drop-shadow(0px 0px 5px rgba(255, 255, 255, 1));
+ transform: scale(1.075);
+ transition: transform 0.3s ease;
+}
+
+.btn-menu:hover {
+ filter: drop-shadow(0px 0px 5px rgba(255, 255, 255, 1));
+ transform: scale(1.075);
+ transition: transform 0.3s ease;
+}
+
 .btn-logo {
   margin: 60px 100px 0px 170px;
   width: 55px;
