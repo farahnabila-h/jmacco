@@ -23,6 +23,10 @@ body {
   color: #FFFFFF;
 }
 
+.menu-toggle {
+  display: none;
+}
+
 #navigation {
   z-index: 3;
   position: relative;
@@ -53,27 +57,114 @@ body {
   left: 18px;
 }
 
-.btn-menu {
-  top: 73px;
-  left: 55px;
-}
-
 .btn-home:hover {
  filter: drop-shadow(0px 0px 5px rgba(255, 255, 255, 1));
  transform: scale(1.075);
  transition: transform 0.3s ease;
 }
 
+.btn-menu {
+  position: absolute;
+  top: 73.5px;
+  left: 58px;
+  color: #FFFFFF;
+  font-size: 30px;
+  line-height: 1;
+  cursor: pointer;
+}
+
 .btn-menu:hover {
- filter: drop-shadow(0px 0px 5px rgba(255, 255, 255, 1));
- transform: scale(1.075);
- transition: transform 0.3s ease;
+  filter: drop-shadow(0px 0px 5px rgba(255, 255, 255, 1));
+  transform: scale(1.075);
+  transition: transform 0.3s ease;
 }
 
 .btn-logo {
   margin: 60px 100px 0px 170px;
   width: 55px;
 }
+
+.dropdown-menu {
+  position: fixed;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: 100%;
+  max-width: 390px;
+  background-color: #362A28;
+  z-index: 20;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 24px;
+  box-sizing: border-box;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateX(-50%) translateY(-12px);
+  transition: opacity 0.25s ease, transform 0.25s ease, visibility 0.25s ease;
+}
+
+.menu-toggle:checked ~ .dropdown-menu {
+  opacity: 1;
+  visibility: visible;
+  transform: translateX(-50%) translateY(0);
+}
+
+.close-menu {
+  position: absolute;
+  top: 24px;
+  right: 28px;
+  color: #FFEFC2;
+  font-size: 38px;
+  line-height: 1;
+  cursor: pointer;
+  transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.close-menu:hover {
+  color: #FFE8A9;
+  transform: scale(1.1);
+}
+
+.dropdown-links {
+  width: 100%;
+  max-width: 300px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.dropdown-item {
+  color: #FFEFC2;
+  background-color: rgba(255, 239, 194, 0.06);
+  border: 1px solid #FFEFC2;
+  border-radius: 10px;
+  text-decoration: none;
+  text-align: center;
+  font-family: 'Abhaya Libre', serif;
+  font-size: 16px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  padding: 16px 20px;
+  transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+.dropdown-item:hover {
+  background-color: #FFE8A9;
+  color: #362A28;
+  transform: scale(1.03);
+}
+
+.main-content {
+  width: 100%;
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
 
 #bg {
   z-index: 1;

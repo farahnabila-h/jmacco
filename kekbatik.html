@@ -9,15 +9,28 @@
 
 <body>
   <div class="mobile-container">
+  <input type="checkbox" id="menu-toggle" class="menu-toggle">
+	  
   <div id="navigation">
     <img src="jmaccokekbatik/navbar.png" width="390px">
   </div>
     
-  <div id="buttons">
+ <div id="buttons">
     <a href="homepage.html"><img src="jmaccokekbatik/home.png" width="40px" class="btn-home"></a>
-	<a href="homepage.html"><img src="jmaccokekbatik/menu.png" width="30px" class="btn-menu"></a>
+	<label for="menu-toggle" class="btn-menu">&#9776;</label>
     <img src="jmaccokekbatik/logo2.png" width="50px" class="btn-logo">
   </div>
+	 
+<nav id="dropdown-menu" class="dropdown-menu" aria-label="Main navigation">
+    <label for="menu-toggle" class="close-menu" aria-label="Close menu">&times;</label>
+    <div class="dropdown-links">
+      <a href="homepage.html" class="dropdown-item">PRODUCTS &amp; SERVICES</a>
+      <a href="aboutus.html" class="dropdown-item">ABOUT US</a>
+      <a href="contact.html" class="dropdown-item">CONTACT US</a>
+    </div>
+  </nav>
+	
+ <div class="main-content">
 	  
   <div id="bg">
     <img src="jmaccokekbatik/bg.png" width="390" height=" 550px">
